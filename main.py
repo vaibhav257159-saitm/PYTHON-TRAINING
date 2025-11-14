@@ -488,8 +488,4 @@ data = {"Math":90,"Science":85,"English":78}
 s = pd.Series(data)
 print(s)
 
-import pandas as pd
-df = pd.read_csv("Day_01\StudentsPerformance.csv")
-print(df.head()) #agar head element empty rahega to by default 5 dataset print kraega
-#head ke andar jitni value daaloge utne dataset print ho jaenge csv file me se
 
